@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CADASTRO DE ALUNOS: ARRAY E FUNÇÕES - TURMA A</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+
+    <h1>Cadastro de Alunos</h1>
+    <form id="formAluno">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="number" id="nota1" placeholder="Nota 1" step="any" required>
+        <input type="number" id="nota2" placeholder="Nota 2" step="any" required>
+
+    <button type="submit">Cadastrar</button>
+    </form>
+
+        <div id="lista"></div>
+        <canvas id="graficoNotas" style="color: white;"></canvas>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
